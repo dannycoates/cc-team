@@ -1,0 +1,10 @@
+{
+  "name": "cc-team",
+  "description": "Team agent management for Claude Code",
+  "version": "0.1.0",
+  "author": {
+    "name": "Danny Coates"
+  },
+  "repository": "https://github.com/dannycoates/cc-team",
+  "license": "MIT"
+}

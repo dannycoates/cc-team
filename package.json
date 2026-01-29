@@ -1,0 +1,8 @@
+{
+  "name": "cc-team",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "cc-team": "./bin/cc-team.js"
+  }
+}
