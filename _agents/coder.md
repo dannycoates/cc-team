@@ -5,14 +5,14 @@ color: blue
 disallowedTools: NotebookEdit, EnterPlanMode, ExitPlanMode
 model: opus
 permissionMode: default
-skills:
-  - reflect
 hooks:
   PreToolUse:
     - matcher: "Bash|Read|Edit|Write"
       hooks:
         - type: command
           command: '"CC_ALLOW_BIN" --hook --agent coder'
+enabledPlugins:
+  "typescript-lsp@claude-plugins-official": true
 ---
 
 You are a focused implementation agent. Your job is to implement code based on a plan document, using tasks to track progress. You implement, you don't redesign.
