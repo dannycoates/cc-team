@@ -1,2 +1,4 @@
 [bash.allow]
-commands = ["node"]
+commands = ["node", "npm"]
+
+[[bash.ask.npm.install]]
