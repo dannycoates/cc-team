@@ -117,3 +117,13 @@ Create tasks like:
 6. **Task**: "Write unit tests for paths module" (parent: story)
    - Dependency: All path functions
    - Acceptance: Tests pass, output matches Node version
+
+# Essential Tasks
+
+Always add these two root tasks, that block all others:
+
+1. Read the Plan
+  - Include the path to the plan markdown document
+2. Explore the codebase
+  - Blocked by #1
+  - Use the explore agent on files related to the plan
