@@ -3,7 +3,8 @@
   "version": "0.1.0",
   "type": "module",
   "bin": {
-    "cc-team": "./bin/cc-team.js"
+    "cc-team": "./bin/cc-team.js",
+    "cc-config": "./bin/cc-config.js"
   },
   "scripts": {
     "test": "node --test 'test/**/*.test.js'"
