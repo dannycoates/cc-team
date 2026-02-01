@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "fs": { "command": "fs-server" },
+    "git": { "command": "git-server" }
+  }
+}

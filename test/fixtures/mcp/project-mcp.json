@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "fs": { "command": "custom-fs" },
+    "db": { "command": "db-server" }
+  }
+}

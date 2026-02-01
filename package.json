@@ -4,5 +4,8 @@
   "type": "module",
   "bin": {
     "cc-team": "./bin/cc-team.js"
+  },
+  "scripts": {
+    "test": "node --test 'test/**/*.test.js'"
   }
 }
